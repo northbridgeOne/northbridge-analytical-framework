@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you utilize this framework, research methodology, or decision rubrics, please cite it as below."
+authors:
+  - name: "Northbridge Analysis Governance Research"
+    website: "https://northbridgeanalysis.com"
+title: "Pre-Decision Analytical Governance Framework: Methodological Foundations for Technology Under Institutional Liability"
+version: 1.0.0
+date-released: 2026-11-30
+url: "https://northbridgeanalysis.com/framework/pre-decision-framework/"
+repository-code: "https://github.com/northbridgeOne/northbridge-analytical-framework"
+keywords:
+  - "AI governance"
+  - "pre-decision analysis"
+  - "institutional liability"
+  - "decision ownership"
+  - "evidentiary integrity"
+  - "silent failure"
+license: CC-BY-4.0
