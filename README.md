@@ -1,6 +1,7 @@
 # Northbridge Pre-Decision Analytical Governance Framework
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24761252.svg)](https://doi.org/10.5281/zenodo.24761252)
 [![Methodology](https://img.shields.io/badge/Practice-Pre--Decision_Governance-0b0d10.svg)](https://northbridgeanalysis.com)
 [![Canonical Portal](https://img.shields.io/badge/Official_Portal-northbridgeanalysis.com-blue.svg)](https://northbridgeanalysis.com)
 

@@ -8,6 +8,7 @@ version: 1.0.0
 date-released: 2026-11-30
 url: "https://northbridgeanalysis.com/framework/pre-decision-framework/"
 repository-code: "https://github.com/northbridgeOne/northbridge-analytical-framework"
+doi: "10.5281/zenodo.24761252"
 keywords:
   - "AI governance"
   - "pre-decision analysis"
