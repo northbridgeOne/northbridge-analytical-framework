@@ -67,6 +67,11 @@ Detailed practice area analyses and institutional memorandums are maintained at 
 
 Review the formal [12-point Pre-Decision Evaluation Checklist](rubrics/pre_decision_checklist.md) included in this repository.
 
+## Related Publications
+
+* **Zenodo Working Paper (DOI):** [Pre-Decision Analytical Governance Framework: Methodological Foundations for Technology Under Institutional Liability](https://doi.org/10.5281/zenodo.24761252)
+* **Analytical Governance Series (Medium):** [Why Silent Failure Matters More Than System Downtime in Institutional AI Adoption](https://medium.com/@inquiries_3361/why-silent-failure-matters-more-than-system-downtime-in-institutional-ai-adoption-f22647135fd6)
+
 ---
 
 ## Citation & Academic Use
